@@ -1,17 +1,17 @@
 {
-  "last_audit_utc": "2026-12-04T07:30:16.164Z",
+  "last_audit_utc": "2026-12-04T07:30:30.186Z",
   "engine_version": "1.4.0",
   "cluster_name": "aks-enterprise-prod-eu-west-1",
   "audit_standard": "Kubernetes Pod Security Standards (PSS Restricted) & CIS Kubernetes Benchmark v1.8",
   "metrics": {
-    "total_workloads_evaluated": 192,
-    "compliant_workloads": 182,
-    "compliance_ratio": 0.965,
+    "total_workloads_evaluated": 184,
+    "compliant_workloads": 185,
+    "compliance_ratio": 0.975,
     "privileged_pods_in_prod": 0,
     "root_containers_detected": 1,
-    "missing_resource_limits": 3
+    "missing_resource_limits": 2
   },
   "admission_enforcement": "STRICT_DENY",
-  "cluster_posture_score": 96.5,
+  "cluster_posture_score": 97.5,
   "status": "COMPLIANT"
 }
