@@ -1,0 +1,1 @@
+PyYAML>=6.0  # optional at runtime: a built-in fallback parser is used if absent
