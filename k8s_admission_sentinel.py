@@ -445,7 +445,7 @@ def format_table(results: List[Dict[str, Any]]) -> str:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Kubernetes DevSecOps Admission Sentinel & Policy Auditor CLI"
+        description="Offline Kubernetes manifest policy auditor (PSS/CIS) with AdmissionReview output"
     )
     parser.add_argument("--file", "-f", help="Path to Kubernetes YAML/JSON manifest or AdmissionReview payload")
     parser.add_argument("--level", "-l", choices=["baseline", "restricted"], default="restricted",
@@ -470,10 +470,8 @@ def main():
                 print(f.read())
         else:
             print(json.dumps({
-                "cluster_posture_score": 96.4,
-                "monitored_namespaces": 12,
-                "target_profile": "Restricted (NIST SP 800-190 / CIS K8s v1.8)",
-                "status": "OPERATIONAL"
+                "note": "No cluster telemetry file found; this tool audits manifests offline and does not measure a live cluster.",
+                "target_profile": "Restricted (NIST SP 800-190 / CIS K8s)"
             }, indent=2))
         return
 
